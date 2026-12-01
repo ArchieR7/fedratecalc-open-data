@@ -1,0 +1,998 @@
+{
+  "metadata": {
+    "name": "State individual income tax rates 2026",
+    "description": "Whether each state taxes wages for tax year 2026 and at what rate, read from the state's own source: no state income tax on wages, a flat rate, or graduated brackets with the lowest and the top bracket rate for a single filer. 47 states and the District of Columbia are included, 48 rows. Idaho, Utah and Vermont are left out because FedRateCalc has not verified a source for them. Bracket thresholds, deductions, local taxes and tax on other income are not in this file. The state page named in source_url holds the state's own statement for a state with no wage tax. The official page of the state tax agency is the authority.",
+    "url": "https://fedratecalc.com/data/state-income-tax-rates-2026/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseName": "CC BY 4.0",
+    "attribution": "FedRateCalc",
+    "attributionText": "FedRateCalc (https://fedratecalc.com/data/state-income-tax-rates-2026/), CC BY 4.0",
+    "licenseNote": "The rates come from state agencies; reuse terms of a state agency's own pages are set by that state.",
+    "sources": [
+      {
+        "label": "Alabama: Alabama official source for 2026 rates and withholding",
+        "href": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf"
+      },
+      {
+        "label": "Alaska: Alaska Department of Revenue, personal income",
+        "href": "https://tax.alaska.gov/programs/programs/index.aspx?10001"
+      },
+      {
+        "label": "Arizona: Arizona Laws 2026 chapter 140 (HB 4168) and Arizona Department of Revenue 2026 Form 140ES",
+        "href": "https://www.azleg.gov/legtext/57leg/2R/laws/0140.pdf"
+      },
+      {
+        "label": "Arkansas: Arkansas DFA 2026 Form AR1000ES",
+        "href": "https://www.dfa.arkansas.gov/wp-content/uploads/2026_Final_AR1000ES_2.pdf"
+      },
+      {
+        "label": "California: California Franchise Tax Board: 2026 Form 540-ES instructions (2025 tax table for Form 540) and Form 540 instructions",
+        "href": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html"
+      },
+      {
+        "label": "Colorado: Colorado official source for 2026 rates and withholding",
+        "href": "https://tax.colorado.gov/sites/tax/files/documents/DR_1098_Colorado_Withholding_Worksheet_for_Employees.pdf"
+      },
+      {
+        "label": "Connecticut: Connecticut official source for 2026 rates and withholding",
+        "href": "https://portal.ct.gov/-/media/drs/forms/2025/wth/tpg-211_1225.pdf"
+      },
+      {
+        "label": "Delaware: Delaware official source for 2026 rates and withholding",
+        "href": "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/"
+      },
+      {
+        "label": "District of Columbia: District of Columbia official source for 2026 rates and withholding",
+        "href": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates"
+      },
+      {
+        "label": "Florida: Florida Constitution, Article VII, section 5",
+        "href": "https://www.flsenate.gov/Laws/Constitution"
+      },
+      {
+        "label": "Georgia: Georgia Department of Revenue: important tax updates and 2026 employer withholding guide",
+        "href": "https://dor.georgia.gov/taxes/important-tax-updates"
+      },
+      {
+        "label": "Hawaii: Hawaii Department of Taxation Announcement 2024-03 and N-11 instructions",
+        "href": "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf"
+      },
+      {
+        "label": "Illinois: Illinois Department of Revenue, IL-700-T (2026) and exemption FAQ",
+        "href": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf"
+      },
+      {
+        "label": "Indiana: Indiana official source for 2026 rates and withholding",
+        "href": "https://www.in.gov/dor/files/dn01.pdf"
+      },
+      {
+        "label": "Iowa: Iowa Code chapter 422 (2026)",
+        "href": "https://www.legis.iowa.gov/docs/code/2026/422.html"
+      },
+      {
+        "label": "Kansas: Kansas statutes 79-32,110, 79-32,119 and 79-32,121",
+        "href": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html"
+      },
+      {
+        "label": "Kentucky: Kentucky official source for 2026 rates and withholding",
+        "href": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf"
+      },
+      {
+        "label": "Louisiana: Louisiana official source for 2026 rates and withholding",
+        "href": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf"
+      },
+      {
+        "label": "Maine: Maine official source for 2026 rates and withholding",
+        "href": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf"
+      },
+      {
+        "label": "Maryland: Comptroller of Maryland: 2026 withholding memo, Form MW507 and Tax-General 10-217",
+        "href": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf"
+      },
+      {
+        "label": "Massachusetts: Massachusetts Department of Revenue: surtax, personal exemptions and paid leave pages",
+        "href": "https://www.mass.gov/info-details/massachusetts-4-surtax-on-taxable-income"
+      },
+      {
+        "label": "Michigan: Michigan official source for 2026 rates and withholding",
+        "href": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf"
+      },
+      {
+        "label": "Minnesota: Minnesota official source for 2026 rates and withholding",
+        "href": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption"
+      },
+      {
+        "label": "Mississippi: Mississippi official source for 2026 rates and withholding",
+        "href": "https://www.dor.ms.gov/sites/default/files/tax-forms/business/89700251revised1.13.2026.pdf"
+      },
+      {
+        "label": "Missouri: Missouri Department of Revenue: Form 4282 (2026) and 2025 Form MO-1040 instructions",
+        "href": "https://dor.mo.gov/forms/4282_2026.pdf"
+      },
+      {
+        "label": "Montana: Montana Department of Revenue, House Bill 337 notice",
+        "href": "https://revenue.mt.gov/news/recent-news/HB-337"
+      },
+      {
+        "label": "Nebraska: Nebraska official source for 2026 rates and withholding",
+        "href": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/f_1040N-ES.pdf"
+      },
+      {
+        "label": "Nevada: Nevada Department of Taxation, income tax in Nevada",
+        "href": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/"
+      },
+      {
+        "label": "New Hampshire: New Hampshire Department of Revenue Administration, Interest and Dividends Tax",
+        "href": "https://www.revenue.nh.gov/taxes-glance/interest-dividends-tax"
+      },
+      {
+        "label": "New Jersey: New Jersey Division of Taxation, 2025 NJ-1040 instructions (latest published)",
+        "href": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf"
+      },
+      {
+        "label": "New Mexico: New Mexico Taxation and Revenue Department, FYI-104 (2026 withholding tables)",
+        "href": "https://realfile.tax.newmexico.gov/FYI-104.pdf"
+      },
+      {
+        "label": "New York: New York State Form IT-2105-I (2026) instructions: standard deduction, tax computation worksheets and tax rates",
+        "href": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf"
+      },
+      {
+        "label": "North Carolina: North Carolina Department of Revenue, NC-30 (2026)",
+        "href": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open"
+      },
+      {
+        "label": "North Dakota: North Dakota official source for 2026 rates and withholding",
+        "href": "https://www.tax.nd.gov/sites/www/files/documents/forms/software-developer/individual-income-forms/28709-form-nd-1es-2026%20final.pdf"
+      },
+      {
+        "label": "Ohio: Ohio official source for 2026 rates and withholding",
+        "href": "https://codes.ohio.gov/ohio-revised-code/section-5747.02"
+      },
+      {
+        "label": "Oklahoma: Oklahoma enrolled House Bill 2764 (68 O.S. 2355) and OW-2 (2026)",
+        "href": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF"
+      },
+      {
+        "label": "Oregon: Oregon Department of Revenue: 2026 withholding formulas, OR-ESTIMATE and combined payroll tax instructions",
+        "href": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf"
+      },
+      {
+        "label": "Pennsylvania: Pennsylvania Department of Revenue personal income tax page",
+        "href": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax"
+      },
+      {
+        "label": "Rhode Island: Rhode Island official source for 2026 rates and withholding",
+        "href": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-11/ADV_2025_22_Inflation_Adjustments.pdf"
+      },
+      {
+        "label": "South Carolina: South Carolina official source for 2026 rates and withholding",
+        "href": "https://dor.sc.gov/sites/dor/files/policies/IL26-20.pdf"
+      },
+      {
+        "label": "South Dakota: South Dakota Department of Revenue, individual taxes",
+        "href": "https://dor.sd.gov/individuals/taxes/"
+      },
+      {
+        "label": "Tennessee: Tennessee Department of Revenue, Hall income tax",
+        "href": "https://www.tn.gov/revenue/taxes/hall-income-tax.html"
+      },
+      {
+        "label": "Texas: Texas Constitution, Article 8, Section 24-a",
+        "href": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm"
+      },
+      {
+        "label": "Virginia: Virginia official source for 2026 rates and withholding",
+        "href": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf"
+      },
+      {
+        "label": "Washington: Washington Department of Revenue, income tax",
+        "href": "https://dor.wa.gov/taxes-rates/income-tax"
+      },
+      {
+        "label": "West Virginia: West Virginia State Tax Division, 2026 rate reduction page and IT-100.2A",
+        "href": "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx"
+      },
+      {
+        "label": "Wisconsin: Wisconsin official source for 2026 rates and withholding",
+        "href": "https://www.revenue.wi.gov/TaxForms2026/2026-Form1-ES-Inst.pdf"
+      },
+      {
+        "label": "Wyoming: Wyoming Legislative Service Office, Wyoming Tax Rates and Collections",
+        "href": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf"
+      }
+    ],
+    "generated": "2026-11-15",
+    "dataAsOf": "2026-10-31",
+    "temporalCoverage": "2026-01-01/2026-12-31",
+    "columns": [
+      {
+        "name": "state",
+        "type": "string",
+        "meaning": "State name: 47 states and the District of Columbia, 48 rows. Idaho, Utah and Vermont are not verified and have no row."
+      },
+      {
+        "name": "state_abbr",
+        "type": "string",
+        "meaning": "Two-letter postal abbreviation."
+      },
+      {
+        "name": "tax_year",
+        "type": "integer",
+        "meaning": "The tax year of the rates."
+      },
+      {
+        "name": "tax_kind",
+        "type": "enum",
+        "meaning": "none (no state income tax on wages), flat (one rate) or graduated (brackets)."
+      },
+      {
+        "name": "lowest_rate_pct",
+        "type": "number",
+        "meaning": "Flat rate, or the rate of the first bracket for a single filer, in percent; empty when there is no wage tax."
+      },
+      {
+        "name": "top_rate_pct",
+        "type": "number",
+        "meaning": "Flat rate, or the highest marginal rate for a single filer, in percent, including the state surtax or surcharge on high incomes; the states that include one are flagged in top_rate_includes_surtax and quoted in top_rate_note. Empty when there is no wage tax."
+      },
+      {
+        "name": "top_rate_includes_surtax",
+        "type": "boolean",
+        "meaning": "true when top_rate_pct includes a state surtax or surcharge on high incomes, false when it does not; empty when there is no wage tax."
+      },
+      {
+        "name": "top_rate_note",
+        "type": "string",
+        "meaning": "The state's own words on the surtax or surcharge, quoted verbatim from the state page saved in the repository; passages are joined by […]. Empty when top_rate_includes_surtax is false."
+      },
+      {
+        "name": "wages_note",
+        "type": "string",
+        "meaning": "A nuance for a state with no wage tax (Washington, New Hampshire, Tennessee), from the retirement income state data; empty when there is none."
+      },
+      {
+        "name": "status",
+        "type": "enum",
+        "meaning": "verified: the figure was read from the state source. Only verified states have a row."
+      },
+      {
+        "name": "source_label",
+        "type": "string",
+        "meaning": "Name of the state source."
+      },
+      {
+        "name": "source_url",
+        "type": "string",
+        "meaning": "The state page or document the figure was read from."
+      },
+      {
+        "name": "page_url",
+        "type": "string",
+        "meaning": "The state's FedRateCalc income tax page."
+      }
+    ]
+  },
+  "rows": [
+    {
+      "state": "Alabama",
+      "state_abbr": "AL",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 2,
+      "top_rate_pct": 5,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Alabama official source for 2026 rates and withholding",
+      "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/alabama/"
+    },
+    {
+      "state": "Alaska",
+      "state_abbr": "AK",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Alaska Department of Revenue, personal income",
+      "source_url": "https://tax.alaska.gov/programs/programs/index.aspx?10001",
+      "page_url": "https://fedratecalc.com/state-income-tax/alaska/"
+    },
+    {
+      "state": "Arizona",
+      "state_abbr": "AZ",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 2.5,
+      "top_rate_pct": 2.5,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Arizona Laws 2026 chapter 140 (HB 4168) and Arizona Department of Revenue 2026 Form 140ES",
+      "source_url": "https://www.azleg.gov/legtext/57leg/2R/laws/0140.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/arizona/"
+    },
+    {
+      "state": "Arkansas",
+      "state_abbr": "AR",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 0,
+      "top_rate_pct": 3.7,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Arkansas DFA 2026 Form AR1000ES",
+      "source_url": "https://www.dfa.arkansas.gov/wp-content/uploads/2026_Final_AR1000ES_2.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/arkansas/"
+    },
+    {
+      "state": "California",
+      "state_abbr": "CA",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 1,
+      "top_rate_pct": 13.3,
+      "top_rate_includes_surtax": true,
+      "top_rate_note": "Behavioral Health Services Tax (previously Mental Health Services Tax) – If your taxable income or nonresident California source taxable income is more than $1,000,000, complete the worksheet below. […] Tax rate – 1%",
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "California Franchise Tax Board: 2026 Form 540-ES instructions (2025 tax table for Form 540) and Form 540 instructions",
+      "source_url": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html",
+      "page_url": "https://fedratecalc.com/state-income-tax/california/"
+    },
+    {
+      "state": "Colorado",
+      "state_abbr": "CO",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 4.4,
+      "top_rate_pct": 4.4,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Colorado official source for 2026 rates and withholding",
+      "source_url": "https://tax.colorado.gov/sites/tax/files/documents/DR_1098_Colorado_Withholding_Worksheet_for_Employees.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/colorado/"
+    },
+    {
+      "state": "Connecticut",
+      "state_abbr": "CT",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 2,
+      "top_rate_pct": 6.99,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Connecticut official source for 2026 rates and withholding",
+      "source_url": "https://portal.ct.gov/-/media/drs/forms/2025/wth/tpg-211_1225.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/connecticut/"
+    },
+    {
+      "state": "Delaware",
+      "state_abbr": "DE",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 0,
+      "top_rate_pct": 6.6,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Delaware official source for 2026 rates and withholding",
+      "source_url": "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/",
+      "page_url": "https://fedratecalc.com/state-income-tax/delaware/"
+    },
+    {
+      "state": "District of Columbia",
+      "state_abbr": "DC",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 4,
+      "top_rate_pct": 10.75,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "District of Columbia official source for 2026 rates and withholding",
+      "source_url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+      "page_url": "https://fedratecalc.com/state-income-tax/district-of-columbia/"
+    },
+    {
+      "state": "Florida",
+      "state_abbr": "FL",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Florida Constitution, Article VII, section 5",
+      "source_url": "https://www.flsenate.gov/Laws/Constitution",
+      "page_url": "https://fedratecalc.com/state-income-tax/florida/"
+    },
+    {
+      "state": "Georgia",
+      "state_abbr": "GA",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 4.99,
+      "top_rate_pct": 4.99,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Georgia Department of Revenue: important tax updates and 2026 employer withholding guide",
+      "source_url": "https://dor.georgia.gov/taxes/important-tax-updates",
+      "page_url": "https://fedratecalc.com/state-income-tax/georgia/"
+    },
+    {
+      "state": "Hawaii",
+      "state_abbr": "HI",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 1.4,
+      "top_rate_pct": 11,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Hawaii Department of Taxation Announcement 2024-03 and N-11 instructions",
+      "source_url": "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/hawaii/"
+    },
+    {
+      "state": "Illinois",
+      "state_abbr": "IL",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 4.95,
+      "top_rate_pct": 4.95,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Illinois Department of Revenue, IL-700-T (2026) and exemption FAQ",
+      "source_url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/illinois/"
+    },
+    {
+      "state": "Indiana",
+      "state_abbr": "IN",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 2.95,
+      "top_rate_pct": 2.95,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Indiana official source for 2026 rates and withholding",
+      "source_url": "https://www.in.gov/dor/files/dn01.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/indiana/"
+    },
+    {
+      "state": "Iowa",
+      "state_abbr": "IA",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 3.8,
+      "top_rate_pct": 3.8,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Iowa Code chapter 422 (2026)",
+      "source_url": "https://www.legis.iowa.gov/docs/code/2026/422.html",
+      "page_url": "https://fedratecalc.com/state-income-tax/iowa/"
+    },
+    {
+      "state": "Kansas",
+      "state_abbr": "KS",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 5.2,
+      "top_rate_pct": 5.58,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Kansas statutes 79-32,110, 79-32,119 and 79-32,121",
+      "source_url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+      "page_url": "https://fedratecalc.com/state-income-tax/kansas/"
+    },
+    {
+      "state": "Kentucky",
+      "state_abbr": "KY",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 3.5,
+      "top_rate_pct": 3.5,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Kentucky official source for 2026 rates and withholding",
+      "source_url": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/kentucky/"
+    },
+    {
+      "state": "Louisiana",
+      "state_abbr": "LA",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 3,
+      "top_rate_pct": 3,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Louisiana official source for 2026 rates and withholding",
+      "source_url": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/louisiana/"
+    },
+    {
+      "state": "Maine",
+      "state_abbr": "ME",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 5.8,
+      "top_rate_pct": 9.15,
+      "top_rate_includes_surtax": true,
+      "top_rate_note": "For tax years beginning on or after January 1, 2026, the tax calculated above is increased by a surcharge of 2% on the portion of the taxpayer’s Maine taxable income greater than $1,000,000 if filing single, $750,000 if married filing separate; or $1,500,000 if married filing jointly or head of household.",
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Maine official source for 2026 rates and withholding",
+      "source_url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/maine/"
+    },
+    {
+      "state": "Maryland",
+      "state_abbr": "MD",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 2,
+      "top_rate_pct": 6.5,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Comptroller of Maryland: 2026 withholding memo, Form MW507 and Tax-General 10-217",
+      "source_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/maryland/"
+    },
+    {
+      "state": "Massachusetts",
+      "state_abbr": "MA",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 5,
+      "top_rate_pct": 9,
+      "top_rate_includes_surtax": true,
+      "top_rate_note": "As of tax year 2023, personal income taxpayers must pay an additional 4% (4% surtax) on taxable income over the surtax threshold. […] Tax year 2026 is $1,107,750",
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Massachusetts Department of Revenue: surtax, personal exemptions and paid leave pages",
+      "source_url": "https://www.mass.gov/info-details/massachusetts-4-surtax-on-taxable-income",
+      "page_url": "https://fedratecalc.com/state-income-tax/massachusetts/"
+    },
+    {
+      "state": "Michigan",
+      "state_abbr": "MI",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 4.25,
+      "top_rate_pct": 4.25,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Michigan official source for 2026 rates and withholding",
+      "source_url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/michigan/"
+    },
+    {
+      "state": "Minnesota",
+      "state_abbr": "MN",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 5.35,
+      "top_rate_pct": 9.85,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Minnesota official source for 2026 rates and withholding",
+      "source_url": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption",
+      "page_url": "https://fedratecalc.com/state-income-tax/minnesota/"
+    },
+    {
+      "state": "Mississippi",
+      "state_abbr": "MS",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 0,
+      "top_rate_pct": 4,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Mississippi official source for 2026 rates and withholding",
+      "source_url": "https://www.dor.ms.gov/sites/default/files/tax-forms/business/89700251revised1.13.2026.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/mississippi/"
+    },
+    {
+      "state": "Missouri",
+      "state_abbr": "MO",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 0,
+      "top_rate_pct": 4.7,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Missouri Department of Revenue: Form 4282 (2026) and 2025 Form MO-1040 instructions",
+      "source_url": "https://dor.mo.gov/forms/4282_2026.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/missouri/"
+    },
+    {
+      "state": "Montana",
+      "state_abbr": "MT",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 4.7,
+      "top_rate_pct": 5.65,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Montana Department of Revenue, House Bill 337 notice",
+      "source_url": "https://revenue.mt.gov/news/recent-news/HB-337",
+      "page_url": "https://fedratecalc.com/state-income-tax/montana/"
+    },
+    {
+      "state": "Nebraska",
+      "state_abbr": "NE",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 2.46,
+      "top_rate_pct": 4.55,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Nebraska official source for 2026 rates and withholding",
+      "source_url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/f_1040N-ES.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/nebraska/"
+    },
+    {
+      "state": "Nevada",
+      "state_abbr": "NV",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Nevada Department of Taxation, income tax in Nevada",
+      "source_url": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/",
+      "page_url": "https://fedratecalc.com/state-income-tax/nevada/"
+    },
+    {
+      "state": "New Hampshire",
+      "state_abbr": "NH",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": "No tax on wages; the Interest and Dividends tax was repealed for periods beginning after December 31, 2024.",
+      "status": "verified",
+      "source_label": "New Hampshire Department of Revenue Administration, Interest and Dividends Tax",
+      "source_url": "https://www.revenue.nh.gov/taxes-glance/interest-dividends-tax",
+      "page_url": "https://fedratecalc.com/state-income-tax/new-hampshire/"
+    },
+    {
+      "state": "New Jersey",
+      "state_abbr": "NJ",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 1.4,
+      "top_rate_pct": 10.75,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "New Jersey Division of Taxation, 2025 NJ-1040 instructions (latest published)",
+      "source_url": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/new-jersey/"
+    },
+    {
+      "state": "New Mexico",
+      "state_abbr": "NM",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 1.5,
+      "top_rate_pct": 5.9,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "New Mexico Taxation and Revenue Department, FYI-104 (2026 withholding tables)",
+      "source_url": "https://realfile.tax.newmexico.gov/FYI-104.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/new-mexico/"
+    },
+    {
+      "state": "New York",
+      "state_abbr": "NY",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 3.9,
+      "top_rate_pct": 10.9,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "New York State Form IT-2105-I (2026) instructions: standard deduction, tax computation worksheets and tax rates",
+      "source_url": "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/new-york/"
+    },
+    {
+      "state": "North Carolina",
+      "state_abbr": "NC",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 3.99,
+      "top_rate_pct": 3.99,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "North Carolina Department of Revenue, NC-30 (2026)",
+      "source_url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
+      "page_url": "https://fedratecalc.com/state-income-tax/north-carolina/"
+    },
+    {
+      "state": "North Dakota",
+      "state_abbr": "ND",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 0,
+      "top_rate_pct": 2.5,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "North Dakota official source for 2026 rates and withholding",
+      "source_url": "https://www.tax.nd.gov/sites/www/files/documents/forms/software-developer/individual-income-forms/28709-form-nd-1es-2026%20final.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/north-dakota/"
+    },
+    {
+      "state": "Ohio",
+      "state_abbr": "OH",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 0,
+      "top_rate_pct": 2.75,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Ohio official source for 2026 rates and withholding",
+      "source_url": "https://codes.ohio.gov/ohio-revised-code/section-5747.02",
+      "page_url": "https://fedratecalc.com/state-income-tax/ohio/"
+    },
+    {
+      "state": "Oklahoma",
+      "state_abbr": "OK",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 0,
+      "top_rate_pct": 4.5,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Oklahoma enrolled House Bill 2764 (68 O.S. 2355) and OW-2 (2026)",
+      "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2764%20ENR.PDF",
+      "page_url": "https://fedratecalc.com/state-income-tax/oklahoma/"
+    },
+    {
+      "state": "Oregon",
+      "state_abbr": "OR",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 4.75,
+      "top_rate_pct": 9.9,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Oregon Department of Revenue: 2026 withholding formulas, OR-ESTIMATE and combined payroll tax instructions",
+      "source_url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/oregon/"
+    },
+    {
+      "state": "Pennsylvania",
+      "state_abbr": "PA",
+      "tax_year": 2026,
+      "tax_kind": "flat",
+      "lowest_rate_pct": 3.07,
+      "top_rate_pct": 3.07,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Pennsylvania Department of Revenue personal income tax page",
+      "source_url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
+      "page_url": "https://fedratecalc.com/state-income-tax/pennsylvania/"
+    },
+    {
+      "state": "Rhode Island",
+      "state_abbr": "RI",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 3.75,
+      "top_rate_pct": 5.99,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Rhode Island official source for 2026 rates and withholding",
+      "source_url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-11/ADV_2025_22_Inflation_Adjustments.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/rhode-island/"
+    },
+    {
+      "state": "South Carolina",
+      "state_abbr": "SC",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 1.99,
+      "top_rate_pct": 5.21,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "South Carolina official source for 2026 rates and withholding",
+      "source_url": "https://dor.sc.gov/sites/dor/files/policies/IL26-20.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/south-carolina/"
+    },
+    {
+      "state": "South Dakota",
+      "state_abbr": "SD",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "South Dakota Department of Revenue, individual taxes",
+      "source_url": "https://dor.sd.gov/individuals/taxes/",
+      "page_url": "https://fedratecalc.com/state-income-tax/south-dakota/"
+    },
+    {
+      "state": "Tennessee",
+      "state_abbr": "TN",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": "No individual income tax on wages; the Hall tax on interest and dividends was repealed for periods beginning January 1, 2021 or later.",
+      "status": "verified",
+      "source_label": "Tennessee Department of Revenue, Hall income tax",
+      "source_url": "https://www.tn.gov/revenue/taxes/hall-income-tax.html",
+      "page_url": "https://fedratecalc.com/state-income-tax/tennessee/"
+    },
+    {
+      "state": "Texas",
+      "state_abbr": "TX",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Texas Constitution, Article 8, Section 24-a",
+      "source_url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm",
+      "page_url": "https://fedratecalc.com/state-income-tax/texas/"
+    },
+    {
+      "state": "Virginia",
+      "state_abbr": "VA",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 2,
+      "top_rate_pct": 5.75,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Virginia official source for 2026 rates and withholding",
+      "source_url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/virginia/"
+    },
+    {
+      "state": "Washington",
+      "state_abbr": "WA",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": "No individual income tax for 2026; from January 1, 2028 a 9.9% income tax applies to individuals and married couples filing jointly with annual adjusted gross income exceeding $1 million.",
+      "status": "verified",
+      "source_label": "Washington Department of Revenue, income tax",
+      "source_url": "https://dor.wa.gov/taxes-rates/income-tax",
+      "page_url": "https://fedratecalc.com/state-income-tax/washington/"
+    },
+    {
+      "state": "West Virginia",
+      "state_abbr": "WV",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 2.11,
+      "top_rate_pct": 4.58,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "West Virginia State Tax Division, 2026 rate reduction page and IT-100.2A",
+      "source_url": "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx",
+      "page_url": "https://fedratecalc.com/state-income-tax/west-virginia/"
+    },
+    {
+      "state": "Wisconsin",
+      "state_abbr": "WI",
+      "tax_year": 2026,
+      "tax_kind": "graduated",
+      "lowest_rate_pct": 3.5,
+      "top_rate_pct": 7.65,
+      "top_rate_includes_surtax": false,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Wisconsin official source for 2026 rates and withholding",
+      "source_url": "https://www.revenue.wi.gov/TaxForms2026/2026-Form1-ES-Inst.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/wisconsin/"
+    },
+    {
+      "state": "Wyoming",
+      "state_abbr": "WY",
+      "tax_year": 2026,
+      "tax_kind": "none",
+      "lowest_rate_pct": null,
+      "top_rate_pct": null,
+      "top_rate_includes_surtax": null,
+      "top_rate_note": null,
+      "wages_note": null,
+      "status": "verified",
+      "source_label": "Wyoming Legislative Service Office, Wyoming Tax Rates and Collections",
+      "source_url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+      "page_url": "https://fedratecalc.com/state-income-tax/wyoming/"
+    }
+  ]
+}

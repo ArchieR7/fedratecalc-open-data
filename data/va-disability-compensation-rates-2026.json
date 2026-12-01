@@ -1,0 +1,1288 @@
+{
+  "metadata": {
+    "name": "VA disability compensation rates 2026 by rating and dependents",
+    "description": "Monthly VA disability compensation rates effective December 1, 2025, as VA publishes them: the 10% and 20% rates, and for each rating from 30% to 100% the amount for a veteran alone and for each combination of spouse, child under 18 and parents, plus the additional amounts for each further child under 18, each child age 18 to 23 in school and a spouse who needs aid and attendance. Amounts are U.S. dollars per month. The amount_kind column says whether a row is a total or an additional amount. The file holds no estimated or proposed rates. The official VA table is the authority, and VA replaces it when it posts a new one.",
+    "url": "https://fedratecalc.com/data/va-disability-compensation-rates-2026/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseName": "CC BY 4.0",
+    "attribution": "FedRateCalc",
+    "attributionText": "FedRateCalc (https://fedratecalc.com/data/va-disability-compensation-rates-2026/), CC BY 4.0",
+    "sources": [
+      {
+        "label": "U.S. Department of Veterans Affairs: Current veterans disability compensation rates",
+        "href": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      },
+      {
+        "label": "38 U.S.C. 1115: Additional compensation for dependents (Cornell Legal Information Institute)",
+        "href": "https://www.law.cornell.edu/uscode/text/38/1115"
+      }
+    ],
+    "generated": "2026-11-15",
+    "dataAsOf": "2026-10-16",
+    "temporalCoverage": "2025-12-01/..",
+    "columns": [
+      {
+        "name": "rating_pct",
+        "type": "integer",
+        "meaning": "Combined disability rating in percent: 10, 20, 30 and so on up to 100."
+      },
+      {
+        "name": "dependent_status",
+        "type": "enum",
+        "meaning": "The column of VA's table: alone, spouse, spouse_1_parent, spouse_2_parents, one_parent, two_parents, child, spouse_child, spouse_child_1_parent, spouse_child_2_parents, child_1_parent, child_2_parents, additional_child_under_18, additional_school_child or additional_spouse_aid_attendance. The 10% and 20% rates have the single status alone: they do not change with dependents."
+      },
+      {
+        "name": "dependent_status_label",
+        "type": "string",
+        "meaning": "The dependent status in words."
+      },
+      {
+        "name": "amount_kind",
+        "type": "enum",
+        "meaning": "total: the whole monthly amount for that rating and status. additional: an amount added to a total, for each further child under 18, each school child or a spouse who needs aid and attendance."
+      },
+      {
+        "name": "monthly_rate_usd",
+        "type": "number",
+        "meaning": "Monthly amount in U.S. dollars."
+      },
+      {
+        "name": "rates_year",
+        "type": "integer",
+        "meaning": "The year of the VA rate table."
+      },
+      {
+        "name": "effective_date",
+        "type": "date",
+        "meaning": "Date the table takes effect (YYYY-MM-DD)."
+      },
+      {
+        "name": "source_url",
+        "type": "string",
+        "meaning": "VA's page with the rate table."
+      }
+    ]
+  },
+  "rows": [
+    {
+      "rating_pct": 10,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 180.42,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 20,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 356.66,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 552.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 617.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 669.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 721.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 604.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 656.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 596.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 666.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 718.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 770.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 648.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 700.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 32,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 105,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 30,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 61,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 795.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 882.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 952.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1022.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 865.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 935.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 853.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 947.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1017.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1087.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 923.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 993.84,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 43,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 140,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 40,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 81,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1132.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1241.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1329.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1417.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1220.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1308.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1205.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1322.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1410.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1498.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1293.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1381.9,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 54,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 176,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 50,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 101,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1435.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1566.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1671.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1776.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1540.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1645.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1523.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1663.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1768.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1873.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1628.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1733.02,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 65,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 211,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 60,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 121,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1808.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1961.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2084.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2207.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1931.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2054.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 1910.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2074.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2197.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2320.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2033.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2156.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 76,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 246,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 70,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 141,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2102.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2277.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2417.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2557.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2242.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2382.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2219.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2406.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2546.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2686.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2359.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2499.15,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 87,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 281,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 80,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 161,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2362.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2559.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2717.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2875.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2520.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2678.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2494.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2704.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2862.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 3020.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2652.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 2810.3,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 98,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 317,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 90,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 181,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "alone",
+      "dependent_status_label": "Veteran alone",
+      "amount_kind": "total",
+      "monthly_rate_usd": 3938.58,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "spouse",
+      "dependent_status_label": "Veteran with spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4158.17,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "spouse_1_parent",
+      "dependent_status_label": "Veteran with spouse and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4334.41,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "spouse_2_parents",
+      "dependent_status_label": "Veteran with spouse and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4510.65,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "one_parent",
+      "dependent_status_label": "Veteran with 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4114.82,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "two_parents",
+      "dependent_status_label": "Veteran with 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4291.06,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "child",
+      "dependent_status_label": "Veteran with child under 18, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4085.43,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "spouse_child",
+      "dependent_status_label": "Veteran with spouse and child under 18",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4318.99,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "spouse_child_1_parent",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 1 parent",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4495.23,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "spouse_child_2_parents",
+      "dependent_status_label": "Veteran with spouse, child under 18 and 2 parents",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4671.47,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "child_1_parent",
+      "dependent_status_label": "Veteran with child under 18 and 1 parent, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4261.67,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "child_2_parents",
+      "dependent_status_label": "Veteran with child under 18 and 2 parents, no spouse",
+      "amount_kind": "total",
+      "monthly_rate_usd": 4437.91,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "additional_child_under_18",
+      "dependent_status_label": "Additional amount for each child under 18 after the first",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 109.11,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "additional_school_child",
+      "dependent_status_label": "Additional amount for each child age 18 to 23 in school",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 352.45,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    },
+    {
+      "rating_pct": 100,
+      "dependent_status": "additional_spouse_aid_attendance",
+      "dependent_status_label": "Additional amount when the spouse needs aid and attendance",
+      "amount_kind": "additional",
+      "monthly_rate_usd": 201.41,
+      "rates_year": 2026,
+      "effective_date": "2025-12-01",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+    }
+  ]
+}

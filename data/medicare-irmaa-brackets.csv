@@ -1,0 +1,106 @@
+year,income_year,filing_status,bracket,bracket_label,magi_lower_usd,magi_upper_usd,lower_inclusive,upper_inclusive,part_b_standard_premium_usd,part_b_adjustment_usd,part_d_adjustment_usd,status,source_url
+2021,2019,individual,1,,,88000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,individual,2,,88000,111000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,individual,3,,111000,138000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,individual,4,,138000,165000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,individual,5,,165000,500000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,individual,6,,500000,,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,joint,1,,,176000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,joint,2,,176000,222000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,joint,3,,222000,276000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,joint,4,,276000,330000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,joint,5,,330000,750000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,joint,6,,750000,,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,separate,1,,,88000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,separate,2,,88000,412000,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2021,2019,separate,3,,412000,,,,148.5,,,official,https://www.cms.gov/newsroom/fact-sheets/2021-medicare-parts-b-premiums-deductibles
+2022,2020,individual,1,,,91000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,individual,2,,91000,114000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,individual,3,,114000,142000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,individual,4,,142000,170000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,individual,5,,170000,500000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,individual,6,,500000,,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,joint,1,,,182000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,joint,2,,182000,228000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,joint,3,,228000,284000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,joint,4,,284000,340000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,joint,5,,340000,750000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,joint,6,,750000,,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,separate,1,,,91000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,separate,2,,91000,409000,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2022,2020,separate,3,,409000,,,,170.1,,,official,https://www.cms.gov/newsroom/fact-sheets/2022-medicare-parts-b-premiums-deductibles-2022-medicare-part-d-income-related-monthly-adjustment
+2023,2021,individual,1,,,97000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,individual,2,,97000,123000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,individual,3,,123000,153000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,individual,4,,153000,183000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,individual,5,,183000,500000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,individual,6,,500000,,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,joint,1,,,194000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,joint,2,,194000,246000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,joint,3,,246000,306000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,joint,4,,306000,366000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,joint,5,,366000,750000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,joint,6,,750000,,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,separate,1,,,97000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,separate,2,,97000,403000,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2023,2021,separate,3,,403000,,,,164.9,,,official,https://www.cms.gov/newsroom/fact-sheets/2023-medicare-parts-b-premiums-and-deductibles-2023-medicare-part-d-income-related-monthly
+2024,2022,individual,1,,,103000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,individual,2,,103000,129000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,individual,3,,129000,161000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,individual,4,,161000,193000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,individual,5,,193000,500000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,individual,6,,500000,,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,joint,1,,,206000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,joint,2,,206000,258000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,joint,3,,258000,322000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,joint,4,,322000,386000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,joint,5,,386000,750000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,joint,6,,750000,,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,separate,1,,,103000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,separate,2,,103000,397000,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2024,2022,separate,3,,397000,,,,174.7,,,official,https://www.cms.gov/newsroom/fact-sheets/2024-medicare-parts-b-premiums-and-deductibles
+2025,2023,individual,1,,,106000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,individual,2,,106000,133000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,individual,3,,133000,167000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,individual,4,,167000,200000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,individual,5,,200000,500000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,individual,6,,500000,,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,joint,1,,,212000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,joint,2,,212000,266000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,joint,3,,266000,334000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,joint,4,,334000,400000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,joint,5,,400000,750000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,joint,6,,750000,,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,separate,1,,,106000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,separate,2,,106000,394000,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2025,2023,separate,3,,394000,,,,185,,,official,https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles
+2026,2024,individual,1,"$109,000 or less",,109000,,true,202.9,0,0,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,individual,2,"Above $109,000 up to $137,000",109000,137000,false,true,202.9,81.2,14.5,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,individual,3,"Above $137,000 up to $171,000",137000,171000,false,true,202.9,202.9,37.5,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,individual,4,"Above $171,000 up to $205,000",171000,205000,false,true,202.9,324.6,60.4,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,individual,5,"Above $205,000 and below $500,000",205000,500000,false,false,202.9,446.3,83.3,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,individual,6,"$500,000 or more",500000,,true,,202.9,487,91,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,joint,1,"$218,000 or less",,218000,,true,202.9,0,0,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,joint,2,"Above $218,000 up to $274,000",218000,274000,false,true,202.9,81.2,14.5,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,joint,3,"Above $274,000 up to $342,000",274000,342000,false,true,202.9,202.9,37.5,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,joint,4,"Above $342,000 up to $410,000",342000,410000,false,true,202.9,324.6,60.4,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,joint,5,"Above $410,000 and below $750,000",410000,750000,false,false,202.9,446.3,83.3,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,joint,6,"$750,000 or more",750000,,true,,202.9,487,91,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,separate,1,"$109,000 or less",,109000,,true,202.9,0,0,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,separate,2,"Above $109,000 and below $391,000",109000,391000,false,false,202.9,446.3,83.3,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2026,2024,separate,3,"$391,000 or more",391000,,true,,202.9,487,91,official,https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles
+2027,2025,individual,1,"$112,000 or less",,112000,,true,209.4,0,0,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,individual,2,"Above $112,000 up to $141,000",112000,141000,false,true,209.4,83.7,15.4,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,individual,3,"Above $141,000 up to $177,000",141000,177000,false,true,209.4,209.4,39.7,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,individual,4,"Above $177,000 up to $212,000",177000,212000,false,true,209.4,335,64,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,individual,5,"Above $212,000 and below $500,000",212000,500000,false,false,209.4,460.6,88.3,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,individual,6,"$500,000 or more",500000,,true,,209.4,502.4,96.4,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,joint,1,"$224,000 or less",,224000,,true,209.4,0,0,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,joint,2,"Above $224,000 up to $282,000",224000,282000,false,true,209.4,83.7,15.4,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,joint,3,"Above $282,000 up to $354,000",282000,354000,false,true,209.4,209.4,39.7,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,joint,4,"Above $354,000 up to $424,000",354000,424000,false,true,209.4,335,64,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,joint,5,"Above $424,000 and below $750,000",424000,750000,false,false,209.4,460.6,88.3,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,joint,6,"$750,000 or more",750000,,true,,209.4,502.4,96.4,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,separate,1,"$112,000 or less",,112000,,true,209.4,0,0,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,separate,2,"Above $112,000 and below $388,000",112000,388000,false,false,209.4,460.6,88.3,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+2027,2025,separate,3,"$388,000 or more",388000,,true,,209.4,502.4,96.4,official,https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles

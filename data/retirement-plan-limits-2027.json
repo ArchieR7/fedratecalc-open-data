@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "name": "Retirement plan contribution limits 2027 and 2026",
+    "description": "The retirement plan dollar limits the IRS published for 2027 in Notice 2026-66 (news release IR-2026-136, November 12, 2026), next to the 2026 amounts from Notice 2025-67: the employee deferral limit for 401(k), 403(b), most 457(b) plans and the TSP, the catch-up amounts for age 50 and older and for ages 60 to 63, the IRA limit and IRA catch-up, the SIMPLE limits, the total annual additions limit, the compensation limit, the highly compensated employee threshold and the Roth catch-up wage threshold. Each row names the IRS notice and links it. Only amounts the IRS has published are listed; a computed or estimated amount has no row. The official IRS notice is the authority if this file and the notice differ.",
+    "url": "https://fedratecalc.com/data/retirement-plan-limits-2027/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseName": "CC BY 4.0",
+    "attribution": "FedRateCalc",
+    "attributionText": "FedRateCalc (https://fedratecalc.com/data/retirement-plan-limits-2027/), CC BY 4.0",
+    "sources": [
+      {
+        "label": "IRS Notice 2026-66 (2027 limits)",
+        "href": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf"
+      },
+      {
+        "label": "IRS news release IR-2026-136 (November 12, 2026)",
+        "href": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+      },
+      {
+        "label": "IRS Notice 2025-67 (2026 limits)",
+        "href": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+      }
+    ],
+    "generated": "2026-11-15",
+    "dataAsOf": "2026-11-12",
+    "temporalCoverage": "2026-01-01/2027-12-31",
+    "columns": [
+      {
+        "name": "item_id",
+        "type": "string",
+        "meaning": "Identifier of the limit in src/lib/contributionLimits2027.ts (for example elective, catchUp50, ira)."
+      },
+      {
+        "name": "item",
+        "type": "string",
+        "meaning": "Name of the limit, with the plans it covers where the module names them."
+      },
+      {
+        "name": "statute",
+        "type": "string",
+        "meaning": "The Internal Revenue Code section that sets the limit."
+      },
+      {
+        "name": "amount_2027_usd",
+        "type": "integer",
+        "meaning": "The 2027 amount in U.S. dollars as published by the IRS. For the Roth catch-up wage threshold, the amount for 2026 wages, which decides whether catch-up contributions in 2027 must be Roth."
+      },
+      {
+        "name": "amount_2026_usd",
+        "type": "integer",
+        "meaning": "The 2026 amount in U.S. dollars as published by the IRS. For the Roth catch-up wage threshold, the amount for 2025 wages."
+      },
+      {
+        "name": "note",
+        "type": "string",
+        "meaning": "A note the module attaches to the limit; empty when there is none."
+      },
+      {
+        "name": "status",
+        "type": "enum",
+        "meaning": "official: the amount is printed in the IRS notice. Only official amounts have a row."
+      },
+      {
+        "name": "notice_2027",
+        "type": "string",
+        "meaning": "The IRS notice that prints the 2027 amount."
+      },
+      {
+        "name": "source_url",
+        "type": "string",
+        "meaning": "The IRS notice (PDF) that prints the 2027 amount."
+      },
+      {
+        "name": "release_2027",
+        "type": "string",
+        "meaning": "The IRS news release that announced the 2027 limits."
+      },
+      {
+        "name": "release_url",
+        "type": "string",
+        "meaning": "The IRS news release page."
+      },
+      {
+        "name": "notice_2026",
+        "type": "string",
+        "meaning": "The IRS notice that prints the 2026 amount."
+      },
+      {
+        "name": "source_url_2026",
+        "type": "string",
+        "meaning": "The IRS notice (PDF) that prints the 2026 amount."
+      }
+    ]
+  },
+  "rows": [
+    {
+      "item_id": "elective",
+      "item": "Employee deferral: 401(k), 403(b), most 457(b), TSP",
+      "statute": "26 U.S.C. 402(g)(1), (g)(4)",
+      "amount_2027_usd": 25500,
+      "amount_2026_usd": 24500,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "catchUp50",
+      "item": "Catch-up, age 50 and older",
+      "statute": "26 U.S.C. 414(v)(2)(B)(i), (C)(i)",
+      "amount_2027_usd": 8500,
+      "amount_2026_usd": 8000,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "catchUp60to63",
+      "item": "Catch-up, ages 60 to 63",
+      "statute": "26 U.S.C. 414(v)(2)(E)(i), (C)(i)",
+      "amount_2027_usd": 11750,
+      "amount_2026_usd": 11250,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "annualAdditions",
+      "item": "Total annual additions, defined contribution plan",
+      "statute": "26 U.S.C. 415(c)(1)(A), (d)",
+      "amount_2027_usd": 75000,
+      "amount_2026_usd": 72000,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "compensation",
+      "item": "Compensation limit for plan purposes",
+      "statute": "26 U.S.C. 401(a)(17)",
+      "amount_2027_usd": 375000,
+      "amount_2026_usd": 360000,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "hce",
+      "item": "Highly compensated employee threshold",
+      "statute": "26 U.S.C. 414(q)(1)(B)",
+      "amount_2027_usd": 170000,
+      "amount_2026_usd": 160000,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "ira",
+      "item": "IRA limit (traditional and Roth combined)",
+      "statute": "26 U.S.C. 219(b)(5)(A), (C)",
+      "amount_2027_usd": 7500,
+      "amount_2026_usd": 7500,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "iraCatchUp",
+      "item": "IRA catch-up, age 50 and older",
+      "statute": "26 U.S.C. 219(b)(5)(B)(ii), (C)(iii)",
+      "amount_2027_usd": 1100,
+      "amount_2026_usd": 1100,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "simple",
+      "item": "SIMPLE IRA and SIMPLE 401(k) deferral",
+      "statute": "26 U.S.C. 408(p)(2)(E)",
+      "amount_2027_usd": 17500,
+      "amount_2026_usd": 17000,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "simpleCatchUp",
+      "item": "SIMPLE catch-up, age 50 and older",
+      "statute": "26 U.S.C. 414(v)(2)(B)(ii), (C)(i)",
+      "amount_2027_usd": 4000,
+      "amount_2026_usd": 4000,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "simpleHigher",
+      "item": "SIMPLE deferral, higher limit (small employers)",
+      "statute": "26 U.S.C. 408(p)(2)(E)(ii), (iii)(II)",
+      "amount_2027_usd": 19100,
+      "amount_2026_usd": 18100,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "simpleHigherCatchUp",
+      "item": "SIMPLE catch-up, higher limit (small employers)",
+      "statute": "26 U.S.C. 414(v)(2)(B)(iii), (C)(ii)",
+      "amount_2027_usd": 3850,
+      "amount_2026_usd": 3850,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "simpleCatchUp60to63",
+      "item": "SIMPLE catch-up, ages 60 to 63",
+      "statute": "26 U.S.C. 414(v)(2)(E)(ii), (C)(i)",
+      "amount_2027_usd": 5250,
+      "amount_2026_usd": 5250,
+      "note": null,
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    {
+      "item_id": "rothWageThreshold",
+      "item": "Roth catch-up wage threshold (prior-year FICA wages)",
+      "statute": "26 U.S.C. 414(v)(7)(A), (E)",
+      "amount_2027_usd": 155000,
+      "amount_2026_usd": 150000,
+      "note": "Amount for the wage year; it decides whether catch-up contributions in the next year must be Roth.",
+      "status": "official",
+      "notice_2027": "Notice 2026-66",
+      "source_url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "release_2027": "IR-2026-136",
+      "release_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "notice_2026": "Notice 2025-67",
+      "source_url_2026": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    }
+  ]
+}

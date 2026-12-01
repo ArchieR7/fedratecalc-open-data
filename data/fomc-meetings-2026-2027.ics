@@ -8,7 +8,7 @@ X-WR-CALDESC:FOMC meeting dates 2026-2027. Source: Federal Reserve Board: F
  OMC meeting calendars and information (https://www.federalreserve.gov/mone
  tarypolicy/fomccalendars.htm). Compiled by FedRateCalc\, CC BY 4.0 (https:
  //creativecommons.org/licenses/by/4.0/)\, attribution "FedRateCalc". Gener
- ated 2026-11-05\, data as of 2026-11-06. https://fedratecalc.com/data/fomc
+ ated 2026-11-05\, data as of 2026-11-27. https://fedratecalc.com/data/fomc
  -meetings-2026-2027/
 X-WR-TIMEZONE:America/New_York
 BEGIN:VTIMEZONE
@@ -155,12 +155,12 @@ UID:fomc-2027-03-17@fedratecalc.com
 DTSTAMP:20261105T000000Z
 DTSTART;TZID=America/New_York:20270317T140000
 DTEND;TZID=America/New_York:20270317T143000
-SUMMARY:FOMC statement (SEP meeting)
+SUMMARY:FOMC statement
 DESCRIPTION:Federal Open Market Committee meeting of March 16\, 2027 to Mar
- ch 17\, 2027\; statement at 2:00 p.m. ET with the Summary of Economic Proj
- ections. The Federal Reserve lists this date as tentative. Source: https:/
- /www.federalreserve.gov/monetarypolicy/fomccalendars.htm. FedRateCalc\, CC
-  BY 4.0\, https://fedratecalc.com/data/fomc-meetings-2026-2027/
+ ch 17\, 2027\; statement at 2:00 p.m. ET. The Federal Reserve lists this d
+ ate as tentative. Source: https://www.federalreserve.gov/monetarypolicy/fo
+ mccalendars.htm. FedRateCalc\, CC BY 4.0\, https://fedratecalc.com/data/fo
+ mc-meetings-2026-2027/
 STATUS:TENTATIVE
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -183,12 +183,12 @@ UID:fomc-2027-06-09@fedratecalc.com
 DTSTAMP:20261105T000000Z
 DTSTART;TZID=America/New_York:20270609T140000
 DTEND;TZID=America/New_York:20270609T143000
-SUMMARY:FOMC statement (SEP meeting)
+SUMMARY:FOMC statement
 DESCRIPTION:Federal Open Market Committee meeting of June 8\, 2027 to June 
- 9\, 2027\; statement at 2:00 p.m. ET with the Summary of Economic Projecti
- ons. The Federal Reserve lists this date as tentative. Source: https://www
- .federalreserve.gov/monetarypolicy/fomccalendars.htm. FedRateCalc\, CC BY 
- 4.0\, https://fedratecalc.com/data/fomc-meetings-2026-2027/
+ 9\, 2027\; statement at 2:00 p.m. ET. The Federal Reserve lists this date 
+ as tentative. Source: https://www.federalreserve.gov/monetarypolicy/fomcca
+ lendars.htm. FedRateCalc\, CC BY 4.0\, https://fedratecalc.com/data/fomc-m
+ eetings-2026-2027/
 STATUS:TENTATIVE
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -211,40 +211,26 @@ UID:fomc-2027-09-15@fedratecalc.com
 DTSTAMP:20261105T000000Z
 DTSTART;TZID=America/New_York:20270915T140000
 DTEND;TZID=America/New_York:20270915T143000
-SUMMARY:FOMC statement (SEP meeting)
-DESCRIPTION:Federal Open Market Committee meeting of September 14\, 2027 to
-  September 15\, 2027\; statement at 2:00 p.m. ET with the Summary of Econo
- mic Projections. The Federal Reserve lists this date as tentative. Source:
-  https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm. FedRateC
- alc\, CC BY 4.0\, https://fedratecalc.com/data/fomc-meetings-2026-2027/
-STATUS:TENTATIVE
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:fomc-2027-10-27@fedratecalc.com
-DTSTAMP:20261105T000000Z
-DTSTART;TZID=America/New_York:20271027T140000
-DTEND;TZID=America/New_York:20271027T143000
 SUMMARY:FOMC statement
-DESCRIPTION:Federal Open Market Committee meeting of October 26\, 2027 to O
- ctober 27\, 2027\; statement at 2:00 p.m. ET. The Federal Reserve lists th
- is date as tentative. Source: https://www.federalreserve.gov/monetarypolic
- y/fomccalendars.htm. FedRateCalc\, CC BY 4.0\, https://fedratecalc.com/dat
- a/fomc-meetings-2026-2027/
+DESCRIPTION:Federal Open Market Committee meeting of September 14\, 2027 to
+  September 15\, 2027\; statement at 2:00 p.m. ET. The Federal Reserve list
+ s this date as tentative. Source: https://www.federalreserve.gov/monetaryp
+ olicy/fomccalendars.htm. FedRateCalc\, CC BY 4.0\, https://fedratecalc.com
+ /data/fomc-meetings-2026-2027/
 STATUS:TENTATIVE
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:fomc-2027-12-08@fedratecalc.com
+UID:fomc-2027-11-17@fedratecalc.com
 DTSTAMP:20261105T000000Z
-DTSTART;TZID=America/New_York:20271208T140000
-DTEND;TZID=America/New_York:20271208T143000
-SUMMARY:FOMC statement (SEP meeting)
-DESCRIPTION:Federal Open Market Committee meeting of December 7\, 2027 to D
- ecember 8\, 2027\; statement at 2:00 p.m. ET with the Summary of Economic 
- Projections. The Federal Reserve lists this date as tentative. Source: htt
- ps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm. FedRateCalc\
- , CC BY 4.0\, https://fedratecalc.com/data/fomc-meetings-2026-2027/
+DTSTART;TZID=America/New_York:20271117T140000
+DTEND;TZID=America/New_York:20271117T143000
+SUMMARY:FOMC statement
+DESCRIPTION:Federal Open Market Committee meeting of November 16\, 2027 to 
+ November 17\, 2027\; statement at 2:00 p.m. ET. The Federal Reserve lists 
+ this date as tentative. Source: https://www.federalreserve.gov/monetarypol
+ icy/fomccalendars.htm. FedRateCalc\, CC BY 4.0\, https://fedratecalc.com/d
+ ata/fomc-meetings-2026-2027/
 STATUS:TENTATIVE
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT

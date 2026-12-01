@@ -1,0 +1,13 @@
+{
+  "title": "FedRateCalc open data: U.S. FOMC dates and decisions, fed funds rate history, economic release calendar, federal holidays, state wage and tax rates, retirement limits, VA rates and Medicare IRMAA brackets",
+  "upload_type": "dataset",
+  "description": "<p>Twelve datasets in CSV, JSON and ICS compiled by FedRateCalc from official U.S. sources (Federal Reserve Board, BLS, BEA, Census Bureau, OPM, IRS, CMS, VA, EIA and state labor and tax departments): FOMC meeting dates 2026-2027, FOMC rate decisions, federal funds target rate and range changes since 1990, the 2026 U.S. economic data release calendar, U.S. federal holidays 2026-2028 with observed dates, state minimum wage rates 2026-2027, state sales tax rates, state individual income tax rates 2026, electricity rates by state, retirement plan contribution limits 2027 and 2026, VA disability compensation rates 2026 and Medicare IRMAA income brackets 2021-2027.</p><p>Each dataset page at https://fedratecalc.com/data/ has a field dictionary, the official source links, an update policy and a citation. The website is the canonical, most current copy; this archive is a snapshot of the GitHub mirror.</p>",
+  "creators": [{ "name": "FedRateCalc" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["FOMC", "federal funds rate", "economic calendar", "federal holidays", "minimum wage", "sales tax", "income tax", "electricity rates", "retirement plan limits", "VA disability compensation", "Medicare IRMAA", "open data"],
+  "related_identifiers": [
+    { "identifier": "https://fedratecalc.com/data/", "relation": "isVersionOf", "resource_type": "dataset" },
+    { "identifier": "https://github.com/ArchieR7/fedratecalc-open-data", "relation": "isSupplementTo", "resource_type": "software" }
+  ]
+}
