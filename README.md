@@ -1,5 +1,7 @@
 # FedRateCalc open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706669.svg)](https://doi.org/10.5281/zenodo.24706669)
+
 U.S. federal rate, calendar, holiday, wage, sales tax and electricity price data in CSV, JSON and ICS, mirrored from the [FedRateCalc open data hub](https://fedratecalc.com/data/). Each dataset is generated from official sources (Federal Reserve Board, BLS, BEA, OPM, EIA, state labor and tax departments) and checked on the date shown on its page.
 
 Synced from https://fedratecalc.com/data/ on 2026-12-01. The website is the canonical, most current copy; this repository is a convenience mirror.
@@ -26,6 +28,8 @@ Synced from https://fedratecalc.com/data/ on 2026-12-01. The website is the cano
 The compiled datasets are licensed under [CC BY 4.0](LICENSE): credit **FedRateCalc** with a link to https://fedratecalc.com/data/. The underlying U.S. government figures are in the public domain.
 
 Suggested citation: FedRateCalc. *<dataset name>*. https://fedratecalc.com/data/ (accessed <date>).
+
+Archived on Zenodo, one version per release: DOI [10.5281/zenodo.24706669](https://doi.org/10.5281/zenodo.24706669) (always resolves to the latest version). To cite the whole archive: FedRateCalc. *FedRateCalc open data*. Zenodo. https://doi.org/10.5281/zenodo.24706669
 
 GitHub shows a "Cite this repository" button from [CITATION.cff](CITATION.cff).
 

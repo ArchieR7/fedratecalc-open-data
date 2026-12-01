@@ -6,6 +6,7 @@ authors:
   - name: "FedRateCalc"
 url: "https://fedratecalc.com/data/"
 repository-code: "https://github.com/ArchieR7/fedratecalc-open-data"
+doi: "10.5281/zenodo.24706669"
 license: CC-BY-4.0
 date-released: "2026-12-01"
 keywords:
