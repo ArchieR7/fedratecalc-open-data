@@ -16,6 +16,8 @@ from pathlib import Path
 
 BASE = "https://fedratecalc.com"
 UA = {"User-Agent": "fedratecalc-open-data-sync"}
+# Zenodo concept DOI: resolves to the latest archived GitHub release (all versions).
+CONCEPT_DOI = "10.5281/zenodo.24706669"
 
 
 def get(url: str) -> bytes:
@@ -58,6 +60,8 @@ def main(repo: Path):
     lines = [
         "# FedRateCalc open data",
         "",
+        f"[![DOI](https://zenodo.org/badge/DOI/{CONCEPT_DOI}.svg)](https://doi.org/{CONCEPT_DOI})",
+        "",
         "U.S. federal rate, calendar, holiday, wage, sales tax and electricity price data in CSV, JSON and ICS, mirrored from the "
         f"[FedRateCalc open data hub]({BASE}/data/). Each dataset is generated from official sources (Federal Reserve "
         "Board, BLS, BEA, OPM, EIA, state labor and tax departments) and checked on the date shown on its page.",
@@ -82,6 +86,10 @@ def main(repo: Path):
         "",
         "Suggested citation: FedRateCalc. *<dataset name>*. " + f"{BASE}/data/ (accessed <date>).",
         "",
+        f"Archived on Zenodo, one version per release: DOI [{CONCEPT_DOI}](https://doi.org/{CONCEPT_DOI}) "
+        "(always resolves to the latest version). To cite the whole archive: FedRateCalc. *FedRateCalc open data*. "
+        f"Zenodo. https://doi.org/{CONCEPT_DOI}",
+        "",
         "GitHub shows a \"Cite this repository\" button from [CITATION.cff](CITATION.cff).",
         "",
         "## Updates",
@@ -101,6 +109,7 @@ def main(repo: Path):
         "  - name: \"FedRateCalc\"\n"
         f"url: \"{BASE}/data/\"\n"
         "repository-code: \"https://github.com/ArchieR7/fedratecalc-open-data\"\n"
+        f"doi: \"{CONCEPT_DOI}\"\n"
         "license: CC-BY-4.0\n"
         f"date-released: \"{today}\"\n"
         "keywords:\n"
