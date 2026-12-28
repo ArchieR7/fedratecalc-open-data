@@ -14,8 +14,8 @@
       }
     ],
     "generated": "2026-11-05",
-    "dataAsOf": "2026-11-27",
-    "temporalCoverage": "2025-01-29/2026-10-28",
+    "dataAsOf": "2026-12-25",
+    "temporalCoverage": "2025-01-29/2026-12-09",
     "columns": [
       {
         "name": "decision_date",
@@ -209,6 +209,16 @@
       "target_upper_pct": 4,
       "sep": "no",
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+      "decision_date": "2026-12-09",
+      "meeting_start_date": "2026-12-08",
+      "decision": "increase",
+      "change_bps": 25,
+      "target_lower_pct": 4,
+      "target_upper_pct": 4.25,
+      "sep": "yes",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ]
 }

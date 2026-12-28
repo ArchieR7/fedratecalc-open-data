@@ -109,3 +109,4 @@ date,direction,change_bps,change_bps_as_printed,target_type,target_lower_pct,tar
 2025-10-30,decrease,-25,25,range,3.75,4,3.75-4.00,openmarket,https://www.federalreserve.gov/monetarypolicy/openmarket.htm,2026-11-05,
 2025-12-11,decrease,-25,25,range,3.5,3.75,3.50-3.75,openmarket,https://www.federalreserve.gov/monetarypolicy/openmarket.htm,2026-11-05,
 2026-09-17,increase,25,25,range,3.75,4,3.75-4.00,openmarket,https://www.federalreserve.gov/monetarypolicy/openmarket.htm,2026-11-05,
+2026-12-09,increase,25,25,range,4,4.25,4.00-4.25,fomc-record,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm,2026-12-09,

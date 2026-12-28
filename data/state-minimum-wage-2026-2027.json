@@ -15,7 +15,7 @@
       }
     ],
     "generated": "2026-11-05",
-    "dataAsOf": "2026-10-16",
+    "dataAsOf": "2026-12-25",
     "temporalCoverage": "2026-01-01/2027-12-31",
     "columns": [
       {
@@ -667,11 +667,11 @@
       "rate_2026_start": 14.42,
       "rate_2026_end": 14.42,
       "rate_2026_end_effective": "2026-01-01",
-      "rate_2027": null,
-      "rate_2027_effective": null,
-      "status_2027": "not announced",
+      "rate_2027": 14.91,
+      "rate_2027_effective": "2027-01-01",
+      "status_2027": "scheduled",
       "federal_minimum_applies": false,
-      "source_url": "https://labor.vermont.gov/press-release/vermont-department-labor-announces-minimum-wage-increase-starting-january-2026",
+      "source_url": "https://labor.vermont.gov/press-release/vermont-department-labor-announces-minimum-wage-increase-starting-january-2027",
       "page_url": "https://fedratecalc.com/minimum-wage/vermont/"
     },
     {

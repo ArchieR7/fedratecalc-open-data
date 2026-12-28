@@ -9,8 +9,8 @@
     "attributionText": "FedRateCalc (https://fedratecalc.com/data/va-disability-compensation-rates-2026/), CC BY 4.0",
     "sources": [
       {
-        "label": "U.S. Department of Veterans Affairs: Current veterans disability compensation rates",
-        "href": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+        "label": "U.S. Department of Veterans Affairs: Veterans disability compensation rates, past rates 2026",
+        "href": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
       },
       {
         "label": "38 U.S.C. 1115: Additional compensation for dependents (Cornell Legal Information Institute)",
@@ -19,7 +19,7 @@
     ],
     "generated": "2026-11-15",
     "dataAsOf": "2026-10-16",
-    "temporalCoverage": "2025-12-01/..",
+    "temporalCoverage": "2025-12-01/2026-11-30",
     "columns": [
       {
         "name": "rating_pct",
@@ -72,7 +72,7 @@
       "monthly_rate_usd": 180.42,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 20,
@@ -82,7 +82,7 @@
       "monthly_rate_usd": 356.66,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -92,7 +92,7 @@
       "monthly_rate_usd": 552.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -102,7 +102,7 @@
       "monthly_rate_usd": 617.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -112,7 +112,7 @@
       "monthly_rate_usd": 669.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -122,7 +122,7 @@
       "monthly_rate_usd": 721.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -132,7 +132,7 @@
       "monthly_rate_usd": 604.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -142,7 +142,7 @@
       "monthly_rate_usd": 656.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -152,7 +152,7 @@
       "monthly_rate_usd": 596.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -162,7 +162,7 @@
       "monthly_rate_usd": 666.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -172,7 +172,7 @@
       "monthly_rate_usd": 718.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -182,7 +182,7 @@
       "monthly_rate_usd": 770.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -192,7 +192,7 @@
       "monthly_rate_usd": 648.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -202,7 +202,7 @@
       "monthly_rate_usd": 700.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -212,7 +212,7 @@
       "monthly_rate_usd": 32,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -222,7 +222,7 @@
       "monthly_rate_usd": 105,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 30,
@@ -232,7 +232,7 @@
       "monthly_rate_usd": 61,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -242,7 +242,7 @@
       "monthly_rate_usd": 795.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -252,7 +252,7 @@
       "monthly_rate_usd": 882.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -262,7 +262,7 @@
       "monthly_rate_usd": 952.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -272,7 +272,7 @@
       "monthly_rate_usd": 1022.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -282,7 +282,7 @@
       "monthly_rate_usd": 865.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -292,7 +292,7 @@
       "monthly_rate_usd": 935.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -302,7 +302,7 @@
       "monthly_rate_usd": 853.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -312,7 +312,7 @@
       "monthly_rate_usd": 947.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -322,7 +322,7 @@
       "monthly_rate_usd": 1017.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -332,7 +332,7 @@
       "monthly_rate_usd": 1087.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -342,7 +342,7 @@
       "monthly_rate_usd": 923.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -352,7 +352,7 @@
       "monthly_rate_usd": 993.84,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -362,7 +362,7 @@
       "monthly_rate_usd": 43,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -372,7 +372,7 @@
       "monthly_rate_usd": 140,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 40,
@@ -382,7 +382,7 @@
       "monthly_rate_usd": 81,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -392,7 +392,7 @@
       "monthly_rate_usd": 1132.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -402,7 +402,7 @@
       "monthly_rate_usd": 1241.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -412,7 +412,7 @@
       "monthly_rate_usd": 1329.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -422,7 +422,7 @@
       "monthly_rate_usd": 1417.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -432,7 +432,7 @@
       "monthly_rate_usd": 1220.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -442,7 +442,7 @@
       "monthly_rate_usd": 1308.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -452,7 +452,7 @@
       "monthly_rate_usd": 1205.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -462,7 +462,7 @@
       "monthly_rate_usd": 1322.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -472,7 +472,7 @@
       "monthly_rate_usd": 1410.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -482,7 +482,7 @@
       "monthly_rate_usd": 1498.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -492,7 +492,7 @@
       "monthly_rate_usd": 1293.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -502,7 +502,7 @@
       "monthly_rate_usd": 1381.9,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -512,7 +512,7 @@
       "monthly_rate_usd": 54,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -522,7 +522,7 @@
       "monthly_rate_usd": 176,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 50,
@@ -532,7 +532,7 @@
       "monthly_rate_usd": 101,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -542,7 +542,7 @@
       "monthly_rate_usd": 1435.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -552,7 +552,7 @@
       "monthly_rate_usd": 1566.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -562,7 +562,7 @@
       "monthly_rate_usd": 1671.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -572,7 +572,7 @@
       "monthly_rate_usd": 1776.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -582,7 +582,7 @@
       "monthly_rate_usd": 1540.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -592,7 +592,7 @@
       "monthly_rate_usd": 1645.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -602,7 +602,7 @@
       "monthly_rate_usd": 1523.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -612,7 +612,7 @@
       "monthly_rate_usd": 1663.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -622,7 +622,7 @@
       "monthly_rate_usd": 1768.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -632,7 +632,7 @@
       "monthly_rate_usd": 1873.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -642,7 +642,7 @@
       "monthly_rate_usd": 1628.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -652,7 +652,7 @@
       "monthly_rate_usd": 1733.02,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -662,7 +662,7 @@
       "monthly_rate_usd": 65,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -672,7 +672,7 @@
       "monthly_rate_usd": 211,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 60,
@@ -682,7 +682,7 @@
       "monthly_rate_usd": 121,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -692,7 +692,7 @@
       "monthly_rate_usd": 1808.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -702,7 +702,7 @@
       "monthly_rate_usd": 1961.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -712,7 +712,7 @@
       "monthly_rate_usd": 2084.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -722,7 +722,7 @@
       "monthly_rate_usd": 2207.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -732,7 +732,7 @@
       "monthly_rate_usd": 1931.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -742,7 +742,7 @@
       "monthly_rate_usd": 2054.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -752,7 +752,7 @@
       "monthly_rate_usd": 1910.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -762,7 +762,7 @@
       "monthly_rate_usd": 2074.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -772,7 +772,7 @@
       "monthly_rate_usd": 2197.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -782,7 +782,7 @@
       "monthly_rate_usd": 2320.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -792,7 +792,7 @@
       "monthly_rate_usd": 2033.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -802,7 +802,7 @@
       "monthly_rate_usd": 2156.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -812,7 +812,7 @@
       "monthly_rate_usd": 76,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -822,7 +822,7 @@
       "monthly_rate_usd": 246,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 70,
@@ -832,7 +832,7 @@
       "monthly_rate_usd": 141,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -842,7 +842,7 @@
       "monthly_rate_usd": 2102.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -852,7 +852,7 @@
       "monthly_rate_usd": 2277.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -862,7 +862,7 @@
       "monthly_rate_usd": 2417.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -872,7 +872,7 @@
       "monthly_rate_usd": 2557.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -882,7 +882,7 @@
       "monthly_rate_usd": 2242.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -892,7 +892,7 @@
       "monthly_rate_usd": 2382.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -902,7 +902,7 @@
       "monthly_rate_usd": 2219.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -912,7 +912,7 @@
       "monthly_rate_usd": 2406.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -922,7 +922,7 @@
       "monthly_rate_usd": 2546.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -932,7 +932,7 @@
       "monthly_rate_usd": 2686.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -942,7 +942,7 @@
       "monthly_rate_usd": 2359.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -952,7 +952,7 @@
       "monthly_rate_usd": 2499.15,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -962,7 +962,7 @@
       "monthly_rate_usd": 87,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -972,7 +972,7 @@
       "monthly_rate_usd": 281,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 80,
@@ -982,7 +982,7 @@
       "monthly_rate_usd": 161,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -992,7 +992,7 @@
       "monthly_rate_usd": 2362.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1002,7 +1002,7 @@
       "monthly_rate_usd": 2559.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1012,7 +1012,7 @@
       "monthly_rate_usd": 2717.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1022,7 +1022,7 @@
       "monthly_rate_usd": 2875.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1032,7 +1032,7 @@
       "monthly_rate_usd": 2520.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1042,7 +1042,7 @@
       "monthly_rate_usd": 2678.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1052,7 +1052,7 @@
       "monthly_rate_usd": 2494.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1062,7 +1062,7 @@
       "monthly_rate_usd": 2704.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1072,7 +1072,7 @@
       "monthly_rate_usd": 2862.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1082,7 +1082,7 @@
       "monthly_rate_usd": 3020.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1092,7 +1092,7 @@
       "monthly_rate_usd": 2652.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1102,7 +1102,7 @@
       "monthly_rate_usd": 2810.3,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1112,7 +1112,7 @@
       "monthly_rate_usd": 98,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1122,7 +1122,7 @@
       "monthly_rate_usd": 317,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 90,
@@ -1132,7 +1132,7 @@
       "monthly_rate_usd": 181,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1142,7 +1142,7 @@
       "monthly_rate_usd": 3938.58,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1152,7 +1152,7 @@
       "monthly_rate_usd": 4158.17,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1162,7 +1162,7 @@
       "monthly_rate_usd": 4334.41,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1172,7 +1172,7 @@
       "monthly_rate_usd": 4510.65,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1182,7 +1182,7 @@
       "monthly_rate_usd": 4114.82,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1192,7 +1192,7 @@
       "monthly_rate_usd": 4291.06,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1202,7 +1202,7 @@
       "monthly_rate_usd": 4085.43,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1212,7 +1212,7 @@
       "monthly_rate_usd": 4318.99,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1222,7 +1222,7 @@
       "monthly_rate_usd": 4495.23,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1232,7 +1232,7 @@
       "monthly_rate_usd": 4671.47,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1242,7 +1242,7 @@
       "monthly_rate_usd": 4261.67,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1252,7 +1252,7 @@
       "monthly_rate_usd": 4437.91,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1262,7 +1262,7 @@
       "monthly_rate_usd": 109.11,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1272,7 +1272,7 @@
       "monthly_rate_usd": 352.45,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     },
     {
       "rating_pct": 100,
@@ -1282,7 +1282,7 @@
       "monthly_rate_usd": 201.41,
       "rates_year": 2026,
       "effective_date": "2025-12-01",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/"
     }
   ]
 }

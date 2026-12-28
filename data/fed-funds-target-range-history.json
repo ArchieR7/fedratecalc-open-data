@@ -22,8 +22,8 @@
       }
     ],
     "generated": "2026-11-05",
-    "dataAsOf": "2026-11-05",
-    "temporalCoverage": "1990-07-13/2026-11-05",
+    "dataAsOf": "2026-12-09",
+    "temporalCoverage": "1990-07-13/2026-12-09",
     "columns": [
       {
         "name": "date",
@@ -78,7 +78,7 @@
       {
         "name": "source_checked",
         "type": "date",
-        "meaning": "The date the Board pages were checked (YYYY-MM-DD)."
+        "meaning": "The date the Board pages were checked (YYYY-MM-DD), or the FOMC statement date for a row labelled fomc-record."
       },
       {
         "name": "note",
@@ -1626,6 +1626,20 @@
       "source": "openmarket",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
       "source_checked": "2026-11-05",
+      "note": null
+    },
+    {
+      "date": "2026-12-09",
+      "direction": "increase",
+      "change_bps": 25,
+      "change_bps_as_printed": "25",
+      "target_type": "range",
+      "target_lower_pct": 4,
+      "target_upper_pct": 4.25,
+      "level_as_printed": "4.00-4.25",
+      "source": "fomc-record",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source_checked": "2026-12-09",
       "note": null
     }
   ]

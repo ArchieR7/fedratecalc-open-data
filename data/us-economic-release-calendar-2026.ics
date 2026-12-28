@@ -5,14 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:U.S. economic data release calendar 2026
 X-WR-CALDESC:U.S. economic data release calendar 2026. Source: BLS 2026 rel
- ease calendar (https://www.bls.gov/schedule/2026/home.htm)\; BEA release s
- chedule (https://www.bea.gov/news/schedule)\; Census economic indicators c
- alendar (https://www.census.gov/economic-indicators/calendar-listview.html
- )\; Federal Reserve FOMC calendar (https://www.federalreserve.gov/monetary
- policy/fomccalendars.htm). Compiled by FedRateCalc\, CC BY 4.0 (https://cr
- eativecommons.org/licenses/by/4.0/)\, attribution "FedRateCalc". Generated
-  2026-11-05\, data as of 2026-09-12. https://fedratecalc.com/data/us-econo
- mic-release-calendar-2026/
+ ease calendar (https://www.bls.gov/schedule/2026/home.htm)\; BLS release s
+ chedules for 2027 (Employment Situation\, CPI\, PPI\, JOLTS) (https://www.
+ bls.gov/schedule/)\; BEA release schedule (https://www.bea.gov/news/schedu
+ le)\; BEA 2027 release schedule (GDP\, personal income and outlays) (https
+ ://www.bea.gov/news/schedule/next-year)\; OMB 2027 schedule of principal f
+ ederal economic indicators (retail sales) (https://www.census.gov/economic
+ -indicators/econcards/assets/pdf/censusreleaseglance_2027.pdf)\; Census ec
+ onomic indicators calendar (https://www.census.gov/economic-indicators/cal
+ endar-listview.html)\; Federal Reserve FOMC calendar (https://www.federalr
+ eserve.gov/monetarypolicy/fomccalendars.htm). Compiled by FedRateCalc\, CC
+  BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\, attribution "FedR
+ ateCalc". Generated 2026-11-05\, data as of 2026-12-17. https://fedratecal
+ c.com/data/us-economic-release-calendar-2026/
 X-WR-TIMEZONE:America/New_York
 BEGIN:VTIMEZONE
 TZID:America/New_York
