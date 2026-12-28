@@ -178,9 +178,9 @@
         "href": "https://wyoleg.gov/statutes/compress/title39.pdf"
       }
     ],
-    "generated": "2026-11-05",
-    "dataAsOf": "2026-11-13",
-    "temporalCoverage": "2026-11-08/2026-11-13",
+    "generated": "2026-12-28",
+    "dataAsOf": "2026-12-28",
+    "temporalCoverage": "2026-11-08/2026-12-28",
     "columns": [
       {
         "name": "state",
@@ -388,15 +388,15 @@
       "state_abbr": "DC",
       "status": "verified",
       "tax_kind": "sales",
-      "statewide_rate_pct": 7,
-      "rate_effective_date": "2026-10-01",
+      "statewide_rate_pct": 6,
+      "rate_effective_date": null,
       "effective_note": null,
       "local_taxes": "unstated",
-      "caveat": "The statute sets 6.0% for the period before October 1, 2026 and 7.0% beginning on October 1, 2026.",
+      "caveat": "The statute sets 6.0% before October 1, 2027 and 7.0% beginning on October 1, 2027.",
       "source_type": "statute",
       "citation": "DC Official Code 47-2002",
       "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-2002",
-      "checked": "2026-11-08",
+      "checked": "2026-12-28",
       "page_url": "https://fedratecalc.com/sales-tax-calculator/district-of-columbia/"
     },
     {

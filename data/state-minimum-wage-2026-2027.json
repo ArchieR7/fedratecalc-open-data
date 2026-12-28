@@ -14,7 +14,7 @@
         "href": "https://www.dol.gov/agencies/whd/minimum-wage/state"
       }
     ],
-    "generated": "2026-11-05",
+    "generated": "2026-12-28",
     "dataAsOf": "2026-12-25",
     "temporalCoverage": "2026-01-01/2027-12-31",
     "columns": [
@@ -495,7 +495,7 @@
     {
       "state": "New York",
       "state_abbr": "NY",
-      "rate_2026_start": 15.5,
+      "rate_2026_start": 16,
       "rate_2026_end": 16,
       "rate_2026_end_effective": "2026-01-01",
       "rate_2027": null,

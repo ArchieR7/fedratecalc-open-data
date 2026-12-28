@@ -9,12 +9,12 @@ X-WR-CALDESC:U.S. federal holidays 2026-2028 with observed dates. Source: U
  policy-data-oversight/pay-leave/federal-holidays/)\; 5 U.S.C. 6103: Holida
  ys (Cornell Legal Information Institute) (https://www.law.cornell.edu/usco
  de/text/5/6103). Compiled by FedRateCalc\, CC BY 4.0 (https://creativecomm
- ons.org/licenses/by/4.0/)\, attribution "FedRateCalc". Generated 2026-11-0
- 5\, data as of 2026-10-25. https://fedratecalc.com/data/us-federal-holiday
+ ons.org/licenses/by/4.0/)\, attribution "FedRateCalc". Generated 2026-12-2
+ 8\, data as of 2026-10-25. https://fedratecalc.com/data/us-federal-holiday
  s-2026-2028/
 BEGIN:VEVENT
 UID:holiday-2026-new-year-s-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:New Year's Day
@@ -27,7 +27,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-birthday-of-martin-luther-king-jr@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20260119
 DTEND;VALUE=DATE:20260120
 SUMMARY:Birthday of Martin Luther King\, Jr.
@@ -40,7 +40,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-washington-s-birthday@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
 SUMMARY:Washington's Birthday
@@ -53,7 +53,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-memorial-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:Memorial Day
@@ -66,7 +66,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-juneteenth-national-independence-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Juneteenth National Independence Day
@@ -79,7 +79,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-independence-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Independence Day (observed)
@@ -92,7 +92,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-labor-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:Labor Day
@@ -105,7 +105,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-columbus-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Columbus Day
@@ -118,7 +118,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-veterans-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Veterans Day
@@ -131,7 +131,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-thanksgiving-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Thanksgiving Day
@@ -144,7 +144,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-christmas-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas Day
@@ -157,7 +157,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-new-year-s-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:New Year's Day
@@ -170,7 +170,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-birthday-of-martin-luther-king-jr@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Birthday of Martin Luther King\, Jr.
@@ -183,7 +183,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-washington-s-birthday@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Washington's Birthday
@@ -196,7 +196,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-memorial-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Memorial Day
@@ -209,7 +209,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-juneteenth-national-independence-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Juneteenth National Independence Day (observed)
@@ -223,7 +223,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-independence-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:Independence Day (observed)
@@ -236,7 +236,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-labor-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Labor Day
@@ -249,7 +249,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-columbus-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271012
 SUMMARY:Columbus Day
@@ -262,7 +262,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-veterans-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Veterans Day
@@ -275,7 +275,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-thanksgiving-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:Thanksgiving Day
@@ -288,7 +288,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-christmas-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
 SUMMARY:Christmas Day (observed)
@@ -301,7 +301,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-new-year-s-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:New Year's Day (observed)
@@ -314,7 +314,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-birthday-of-martin-luther-king-jr@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20280117
 DTEND;VALUE=DATE:20280118
 SUMMARY:Birthday of Martin Luther King\, Jr.
@@ -327,7 +327,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-washington-s-birthday@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20280221
 DTEND;VALUE=DATE:20280222
 SUMMARY:Washington's Birthday
@@ -340,7 +340,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-memorial-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20280529
 DTEND;VALUE=DATE:20280530
 SUMMARY:Memorial Day
@@ -353,7 +353,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-juneteenth-national-independence-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20280619
 DTEND;VALUE=DATE:20280620
 SUMMARY:Juneteenth National Independence Day
@@ -366,7 +366,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-independence-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20280704
 DTEND;VALUE=DATE:20280705
 SUMMARY:Independence Day
@@ -379,7 +379,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-labor-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20280904
 DTEND;VALUE=DATE:20280905
 SUMMARY:Labor Day
@@ -392,7 +392,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-columbus-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20281009
 DTEND;VALUE=DATE:20281010
 SUMMARY:Columbus Day
@@ -405,7 +405,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-veterans-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20281110
 DTEND;VALUE=DATE:20281111
 SUMMARY:Veterans Day (observed)
@@ -418,7 +418,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-thanksgiving-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20281123
 DTEND;VALUE=DATE:20281124
 SUMMARY:Thanksgiving Day
@@ -431,7 +431,7 @@ URL:https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2028-christmas-day@fedratecalc.com
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20281225
 DTEND;VALUE=DATE:20281226
 SUMMARY:Christmas Day
